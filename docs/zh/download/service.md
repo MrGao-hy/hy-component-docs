@@ -23,17 +23,17 @@
 
 ## :file_folder: 文件传输
 
-| 名称 | 简介 |
-| --- | --- |
-| [WinSCP](https://winscp.net/) | Windows 下图形化 SFTP / FTP / SCP 传输工具 |
-| [FileZilla](https://filezilla-project.org/) | 开源跨平台 FTP 客户端，老牌稳定 |
-| [Cyberduck](https://cyberduck.io/) | macOS / Windows 通用，支持 S3、WebDAV 等协议 |
-| [Transmit](https://panic.com/transmit/) | macOS 上体验极佳的 FTP / SFTP 客户端（付费） |
-| [ForkLift](https://binarynights.com/forklift/) | macOS 双栏文件管理与传输工具 |
-| [lftp](https://lftp.yar.ru/) | 命令行 FTP / SFTP 客户端，支持镜像同步 |
-| [FileGator](https://filegator.io/) | 自托管 Web 文件管理器，多用户权限 |
-| [FileBrowser](https://filebrowser.org/) | 轻量自托管 Web 文件管理，一条命令启动 |
-| [CloudCommander](https://cloudcmd.io/) | 浏览器里的双栏文件管理器 |
+| 名称                                           | 简介                                         |
+| ---------------------------------------------- | -------------------------------------------- |
+| [WinSCP](https://winscp.net/)                  | Windows 下图形化 SFTP / FTP / SCP 传输工具   |
+| [FileZilla](https://filezilla-project.org/)    | 开源跨平台 FTP 客户端，老牌稳定              |
+| [Cyberduck](https://cyberduck.io/)             | macOS / Windows 通用，支持 S3、WebDAV 等协议 |
+| [Transmit](https://panic.com/transmit/)        | macOS 上体验极佳的 FTP / SFTP 客户端（付费） |
+| [ForkLift](https://binarynights.com/forklift/) | macOS 双栏文件管理与传输工具                 |
+| [lftp](https://lftp.yar.ru/)                   | 命令行 FTP / SFTP 客户端，支持镜像同步       |
+| [FileGator](https://filegator.io/)             | 自托管 Web 文件管理器，多用户权限            |
+| [FileBrowser](https://filebrowser.org/)        | 轻量自托管 Web 文件管理，一条命令启动        |
+| [CloudCommander](https://cloudcmd.io/)         | 浏览器里的双栏文件管理器                     |
 
 ## :computer: 服务器管理面板
 
@@ -161,57 +161,57 @@
 
 ## :card_index_dividers: NoSQL & 缓存
 
-| 名称 | 简介 |
-| --- | --- |
-| [MongoDB](https://www.mongodb.com/) | 文档型 NoSQL 数据库，结构灵活 |
-| [Cassandra](https://cassandra.apache.org/) | 高可用宽列数据库，海量写入场景 |
-| [ScyllaDB](https://www.scylladb.com/) | C++ 重写的 Cassandra 兼容数据库，性能更高 |
-| [HBase](https://hbase.apache.org/) | Hadoop 生态列式数据库，海量数据存储 |
-| [CouchDB](https://couchdb.apache.org/) | 面向文档的数据库，HTTP / JSON 接口 |
-| [Couchbase](https://www.couchbase.com/) | 企业级文档数据库，缓存 + 存储一体 |
-| [Neo4j](https://neo4j.com/) | 图数据库代表，关系分析强 |
-| [ArangoDB](https://arango.ai/) | 多模型数据库，文档 / 图 / 键值统一 |
-| [Redis](https://redis.io/) | 高性能内存键值数据库，缓存 / 分布式锁必备 |
-| [Valkey](https://valkey.io/) | Redis 开源分支，Linux 基金会托管 |
-| [KeyDB](https://docs.keydb.dev/) | 多线程 Redis 兼容数据库 |
-| [Dragonfly](https://www.dragonflydb.io/) | 新一代高性能内存数据库，兼容 Redis |
-| [Memcached](https://memcached.org/) | 经典内存缓存，简单高效 |
-| [Aerospike](https://aerospike.com/) | 高并发实时键值数据库 |
+| 名称                                       | 简介                                      |
+| ------------------------------------------ | ----------------------------------------- |
+| [MongoDB](https://www.mongodb.com/)        | 文档型 NoSQL 数据库，结构灵活             |
+| [Cassandra](https://cassandra.apache.org/) | 高可用宽列数据库，海量写入场景            |
+| [ScyllaDB](https://www.scylladb.com/)      | C++ 重写的 Cassandra 兼容数据库，性能更高 |
+| [HBase](https://hbase.apache.org/)         | Hadoop 生态列式数据库，海量数据存储       |
+| [CouchDB](https://couchdb.apache.org/)     | 面向文档的数据库，HTTP / JSON 接口        |
+| [Couchbase](https://www.couchbase.com/)    | 企业级文档数据库，缓存 + 存储一体         |
+| [Neo4j](https://neo4j.com/)                | 图数据库代表，关系分析强                  |
+| [ArangoDB](https://arango.ai/)             | 多模型数据库，文档 / 图 / 键值统一        |
+| [Redis](https://redis.io/)                 | 高性能内存键值数据库，缓存 / 分布式锁必备 |
+| [Valkey](https://valkey.io/)               | Redis 开源分支，Linux 基金会托管          |
+| [KeyDB](https://docs.keydb.dev/)           | 多线程 Redis 兼容数据库                   |
+| [Dragonfly](https://www.dragonflydb.io/)   | 新一代高性能内存数据库，兼容 Redis        |
+| [Memcached](https://memcached.org/)        | 经典内存缓存，简单高效                    |
+| [Aerospike](https://aerospike.com/)        | 高并发实时键值数据库                      |
 
 ## :bar_chart: 分析型 & 时序数据库
 
-| 名称 | 简介 |
-| --- | --- |
-| [ClickHouse](https://clickhouse.com/) | 列式分析型数据库，亿级数据秒级查询 |
-| [Apache Doris](https://doris.apache.org/) | 国产 MPP 分析型数据库，实时 OLAP |
-| [StarRocks](https://www.starrocks.io/) | 高性能实时分析数据库 |
-| [Apache Kylin](https://kylin.apache.org/) | 基于 Hadoop 的预计算 OLAP 引擎 |
-| [Apache Druid](https://druid.apache.org/) | 实时分析数据库，时序与事件数据见长 |
-| [Trino](https://trino.io/) | 分布式 SQL 查询引擎，跨数据源联邦查询 |
-| [Presto](https://prestodb.io/) | 老牌分布式 SQL 查询引擎 |
-| [InfluxDB](https://www.influxdata.com/) | 时序数据库代表，监控指标常用 |
-| [TimescaleDB](https://www.timescale.com/) | 基于 PostgreSQL 的时序数据库 |
-| [TDengine](https://www.taosdata.com/) | 国产时序数据库，物联网场景常用 |
-| [QuestDB](https://questdb.io/) | 高性能时序数据库，SQL 友好 |
-| [Apache IoTDB](https://iotdb.apache.org/) | 国产物联网时序数据库 |
-| [VictoriaMetrics](https://victoriametrics.com/) | 高性能 Prometheus 兼容时序库 |
+| 名称                                            | 简介                                  |
+| ----------------------------------------------- | ------------------------------------- |
+| [ClickHouse](https://clickhouse.com/)           | 列式分析型数据库，亿级数据秒级查询    |
+| [Apache Doris](https://doris.apache.org/)       | 国产 MPP 分析型数据库，实时 OLAP      |
+| [StarRocks](https://www.starrocks.io/)          | 高性能实时分析数据库                  |
+| [Apache Kylin](https://kylin.apache.org/)       | 基于 Hadoop 的预计算 OLAP 引擎        |
+| [Apache Druid](https://druid.apache.org/)       | 实时分析数据库，时序与事件数据见长    |
+| [Trino](https://trino.io/)                      | 分布式 SQL 查询引擎，跨数据源联邦查询 |
+| [Presto](https://prestodb.io/)                  | 老牌分布式 SQL 查询引擎               |
+| [InfluxDB](https://www.influxdata.com/)         | 时序数据库代表，监控指标常用          |
+| [TimescaleDB](https://www.timescale.com/)       | 基于 PostgreSQL 的时序数据库          |
+| [TDengine](https://www.taosdata.com/)           | 国产时序数据库，物联网场景常用        |
+| [QuestDB](https://questdb.io/)                  | 高性能时序数据库，SQL 友好            |
+| [Apache IoTDB](https://iotdb.apache.org/)       | 国产物联网时序数据库                  |
+| [VictoriaMetrics](https://victoriametrics.com/) | 高性能 Prometheus 兼容时序库          |
 
 ## :mag: 搜索引擎 & 向量数据库
 
-| 名称 | 简介 |
-| --- | --- |
+| 名称                                                  | 简介                               |
+| ----------------------------------------------------- | ---------------------------------- |
 | [Elasticsearch](https://www.elastic.co/elasticsearch) | 分布式搜索与分析引擎，全文检索标配 |
-| [OpenSearch](https://opensearch.org/) | AWS 主导的 Elasticsearch 开源分支 |
-| [Apache Solr](https://solr.apache.org/) | 老牌企业级搜索平台 |
-| [Meilisearch](https://www.meilisearch.com/) | 轻量极速搜索，开箱即用 |
-| [Typesense](https://typesense.org/) | 轻量开源搜索引擎，API 简洁 |
-| [Manticore Search](https://manticoresearch.com/) | 高性能全文搜索，Sphinx 后继者 |
-| [Milvus](https://milvus.io/) | 国产开源向量数据库，AI 检索常用 |
-| [Qdrant](https://qdrant.tech/) | Rust 编写的高性能向量数据库 |
-| [Weaviate](https://weaviate.io/) | 支持混合检索的向量数据库 |
-| [Chroma](https://www.trychroma.com/) | 轻量向量数据库，RAG 入门首选 |
-| [pgvector](https://github.com/pgvector/pgvector) | PostgreSQL 向量检索扩展 |
-| [Faiss](https://github.com/facebookresearch/faiss) | Meta 开源向量检索库 |
+| [OpenSearch](https://opensearch.org/)                 | AWS 主导的 Elasticsearch 开源分支  |
+| [Apache Solr](https://solr.apache.org/)               | 老牌企业级搜索平台                 |
+| [Meilisearch](https://www.meilisearch.com/)           | 轻量极速搜索，开箱即用             |
+| [Typesense](https://typesense.org/)                   | 轻量开源搜索引擎，API 简洁         |
+| [Manticore Search](https://manticoresearch.com/)      | 高性能全文搜索，Sphinx 后继者      |
+| [Milvus](https://milvus.io/)                          | 国产开源向量数据库，AI 检索常用    |
+| [Qdrant](https://qdrant.tech/)                        | Rust 编写的高性能向量数据库        |
+| [Weaviate](https://weaviate.io/)                      | 支持混合检索的向量数据库           |
+| [Chroma](https://www.trychroma.com/)                  | 轻量向量数据库，RAG 入门首选       |
+| [pgvector](https://github.com/pgvector/pgvector)      | PostgreSQL 向量检索扩展            |
+| [Faiss](https://github.com/facebookresearch/faiss)    | Meta 开源向量检索库                |
 
 ## :envelope: 消息队列 & 流处理
 
@@ -249,39 +249,39 @@
 
 ## :alarm_clock: 任务调度
 
-| 名称 | 简介 |
-| --- | --- |
-| [XXL-JOB](https://www.xuxueli.com/xxl-job/) | 国产分布式任务调度平台，使用广泛 |
-| [PowerJob](https://www.powerjob.tech/) | 新一代分布式任务调度与计算框架 |
-| [ElasticJob](https://shardingsphere.apache.org/elasticjob/) | 当当开源的分布式任务调度 |
-| [Quartz](https://www.quartz-scheduler.org/) | Java 老牌定时任务框架 |
-| [Apache Airflow](https://airflow.apache.org/) | Python 工作流调度事实标准 |
-| [DolphinScheduler](https://dolphinscheduler.apache.org/) | 国产可视化大数据工作流调度 |
-| [Azkaban](https://azkaban.github.io/) | LinkedIn 开源批量工作流调度 |
-| [Kestra](https://kestra.io/) | 声明式事件驱动编排平台 |
-| [Temporal](https://temporal.io/) | 分布式持久化工作流引擎 |
-| [Celery](https://docs.celeryq.dev/) | Python 分布式任务队列 |
-| [Rundeck](https://www.rundeck.com/) | 运维任务自动化调度平台 |
+| 名称                                                        | 简介                             |
+| ----------------------------------------------------------- | -------------------------------- |
+| [XXL-JOB](https://www.xuxueli.com/xxl-job/)                 | 国产分布式任务调度平台，使用广泛 |
+| [PowerJob](https://www.powerjob.tech/)                      | 新一代分布式任务调度与计算框架   |
+| [ElasticJob](https://shardingsphere.apache.org/elasticjob/) | 当当开源的分布式任务调度         |
+| [Quartz](https://www.quartz-scheduler.org/)                 | Java 老牌定时任务框架            |
+| [Apache Airflow](https://airflow.apache.org/)               | Python 工作流调度事实标准        |
+| [DolphinScheduler](https://dolphinscheduler.apache.org/)    | 国产可视化大数据工作流调度       |
+| [Azkaban](https://azkaban.github.io/)                       | LinkedIn 开源批量工作流调度      |
+| [Kestra](https://kestra.io/)                                | 声明式事件驱动编排平台           |
+| [Temporal](https://temporal.io/)                            | 分布式持久化工作流引擎           |
+| [Celery](https://docs.celeryq.dev/)                         | Python 分布式任务队列            |
+| [Rundeck](https://www.rundeck.com/)                         | 运维任务自动化调度平台           |
 
 ## :globe_with_meridians: Web 服务器 & 反向代理
 
-| 名称 | 简介 |
-| --- | --- |
-| [Nginx](https://nginx.org/) | 高性能反向代理与静态资源服务器 |
-| [OpenResty](https://openresty.org/) | 基于 Nginx + Lua 的可编程 Web 平台 |
-| [Tengine](https://tengine.taobao.org/) | 阿里基于 Nginx 增强的 Web 服务器 |
-| [Angie](https://angie.software/) | Nginx 核心团队出走后的分支 |
-| [Caddy](https://caddyserver.com/) | 自动申请 HTTPS 证书的现代 Web 服务器 |
-| [Apache HTTP Server](https://httpd.apache.org/) | 老牌 Web 服务器，模块生态庞大 |
-| [LiteSpeed](https://www.litespeedtech.com/) | 高性能商业 Web 服务器 |
-| [OpenLiteSpeed](https://openlitespeed.org/) | LiteSpeed 开源版 |
-| [Lighttpd](https://www.lighttpd.net/) | 轻量 Web 服务器，低资源占用 |
-| [Traefik](https://traefik.io/) | 云原生反向代理，自动服务发现 |
-| [Envoy](https://www.envoyproxy.io/) | 云原生边缘与服务代理，Service Mesh 数据面 |
-| [HAProxy](https://www.haproxy.org/) | 高可靠 TCP / HTTP 负载均衡器 |
-| [Varnish](https://varnish-cache.org/) | 高性能 HTTP 缓存加速器 |
-| [Squid](http://www.squid-cache.org/) | 老牌代理缓存服务器 |
-| [H2O](https://h2o.examp1e.net/) | 高性能 HTTP/2 服务器 |
+| 名称                                            | 简介                                      |
+| ----------------------------------------------- | ----------------------------------------- |
+| [Nginx](https://nginx.org/)                     | 高性能反向代理与静态资源服务器            |
+| [OpenResty](https://openresty.org/)             | 基于 Nginx + Lua 的可编程 Web 平台        |
+| [Tengine](https://tengine.taobao.org/)          | 阿里基于 Nginx 增强的 Web 服务器          |
+| [Angie](https://angie.software/)                | Nginx 核心团队出走后的分支                |
+| [Caddy](https://caddyserver.com/)               | 自动申请 HTTPS 证书的现代 Web 服务器      |
+| [Apache HTTP Server](https://httpd.apache.org/) | 老牌 Web 服务器，模块生态庞大             |
+| [LiteSpeed](https://www.litespeedtech.com/)     | 高性能商业 Web 服务器                     |
+| [OpenLiteSpeed](https://openlitespeed.org/)     | LiteSpeed 开源版                          |
+| [Lighttpd](https://www.lighttpd.net/)           | 轻量 Web 服务器，低资源占用               |
+| [Traefik](https://traefik.io/)                  | 云原生反向代理，自动服务发现              |
+| [Envoy](https://www.envoyproxy.io/)             | 云原生边缘与服务代理，Service Mesh 数据面 |
+| [HAProxy](https://www.haproxy.org/)             | 高可靠 TCP / HTTP 负载均衡器              |
+| [Varnish](https://varnish-cache.org/)           | 高性能 HTTP 缓存加速器                    |
+| [Squid](http://www.squid-cache.org/)            | 老牌代理缓存服务器                        |
+| [H2O](https://h2o.examp1e.net/)                 | 高性能 HTTP/2 服务器                      |
 
 ## :balance_scale: 负载均衡 & 高可用
 
@@ -335,28 +335,28 @@
 
 ## :octocat: 代码托管 & CI/CD
 
-| 名称 | 简介 |
-| --- | --- |
-| [Gitea](https://gitea.io/) | 轻量自建 Git 服务，资源占用极低 |
-| [Forgejo](https://forgejo.org/) | Gitea 社区分支，完全开源 |
-| [Gogs](https://gogs.io/) | 极轻量 Git 服务，老牌项目 |
-| [GitLab](https://about.gitlab.com/) | 一体化 DevOps 平台，社区版免费 |
-| [GitHub Enterprise](https://github.com/enterprise) | GitHub 企业版，云端 / 私有部署 |
-| [Bitbucket](https://bitbucket.org/) | Atlassian 代码托管与流水线 |
-| [Gitee](https://gitee.com/) | 国内代码托管平台，企业版可私有部署 |
-| [阿里云效](https://www.aliyun.com/product/yunxiao) | 阿里云 DevOps 一站式平台 |
-| [腾讯 CODING](https://coding.net/) | 腾讯云 DevOps 平台 |
-| [Jenkins](https://www.jenkins.io/) | 老牌自动化构建 / 部署工具 |
-| [Drone](https://www.drone.io/) | 容器化 CI/CD，配置即代码 |
-| [Woodpecker](https://woodpecker-ci.org/) | Drone 社区分支，轻量 CI |
-| [Tekton](https://tekton.dev/) | Kubernetes 原生 CI/CD 流水线 |
-| [Argo Workflows](https://argo-workflows.readthedocs.io/) | Kubernetes 工作流引擎 |
-| [Concourse](https://concourse-ci.org/) | 声明式 CI/CD 流水线 |
-| [GoCD](https://www.gocd.org/) | 持续交付流水线工具，可视化强 |
-| [TeamCity](https://www.jetbrains.com/teamcity/) | JetBrains CI 服务器（付费） |
-| [Bamboo](https://www.atlassian.com/software/bamboo) | Atlassian CI/CD（付费） |
-| [Spinnaker](https://spinnaker.io/) | Netflix 开源持续交付平台 |
-| [Subversion](https://subversion.apache.org/) | 老牌集中式版本控制 |
+| 名称                                                     | 简介                               |
+| -------------------------------------------------------- | ---------------------------------- |
+| [Gitea](https://gitea.io/)                               | 轻量自建 Git 服务，资源占用极低    |
+| [Forgejo](https://forgejo.org/)                          | Gitea 社区分支，完全开源           |
+| [Gogs](https://gogs.io/)                                 | 极轻量 Git 服务，老牌项目          |
+| [GitLab](https://about.gitlab.com/)                      | 一体化 DevOps 平台，社区版免费     |
+| [GitHub Enterprise](https://github.com/enterprise)       | GitHub 企业版，云端 / 私有部署     |
+| [Bitbucket](https://bitbucket.org/)                      | Atlassian 代码托管与流水线         |
+| [Gitee](https://gitee.com/)                              | 国内代码托管平台，企业版可私有部署 |
+| [阿里云效](https://www.aliyun.com/product/yunxiao)       | 阿里云 DevOps 一站式平台           |
+| [腾讯 CODING](https://coding.net/)                       | 腾讯云 DevOps 平台                 |
+| [Jenkins](https://www.jenkins.io/)                       | 老牌自动化构建 / 部署工具          |
+| [Drone](https://www.drone.io/)                           | 容器化 CI/CD，配置即代码           |
+| [Woodpecker](https://woodpecker-ci.org/)                 | Drone 社区分支，轻量 CI            |
+| [Tekton](https://tekton.dev/)                            | Kubernetes 原生 CI/CD 流水线       |
+| [Argo Workflows](https://argo-workflows.readthedocs.io/) | Kubernetes 工作流引擎              |
+| [Concourse](https://concourse-ci.org/)                   | 声明式 CI/CD 流水线                |
+| [GoCD](https://www.gocd.org/)                            | 持续交付流水线工具，可视化强       |
+| [TeamCity](https://www.jetbrains.com/teamcity/)          | JetBrains CI 服务器（付费）        |
+| [Bamboo](https://www.atlassian.com/software/bamboo)      | Atlassian CI/CD（付费）            |
+| [Spinnaker](https://spinnaker.io/)                       | Netflix 开源持续交付平台           |
+| [Subversion](https://subversion.apache.org/)             | 老牌集中式版本控制                 |
 
 ## :airplane: 部署 & Serverless 平台
 
@@ -482,44 +482,44 @@
 
 ## :email: 邮件服务
 
-| 名称 | 简介 |
-| --- | --- |
-| [Mailcow](https://mailcow.email/) | 开源一体化邮件服务器套件 |
-| [Mailu](https://mailu.io/) | 轻量 Docker 部署邮件服务器 |
-| [iRedMail](https://www.iredmail.org/) | 老牌开源邮件服务器方案 |
-| [Poste.io](https://poste.io/) | 一条命令部署的邮件服务器 |
-| [Mail-in-a-Box](https://mailinabox.email/) | 一键自建邮件服务器 |
-| [Modoboa](https://modoboa.org/) | 开源邮件与域名管理平台 |
-| [Roundcube](https://roundcube.net/) | 老牌 Webmail 客户端 |
-| [Postfix](https://www.postfix.org/) | 最常用的开源 MTA |
-| [Dovecot](https://www.dovecot.org/) | 开源 IMAP / POP3 服务 |
-| [Exim](https://www.exim.org/) | 老牌开源 MTA，Debian 默认 |
-| [阿里云邮件推送](https://www.aliyun.com/product/directmail) | 阿里云事务 / 营销邮件服务 |
-| [腾讯云邮件推送](https://cloud.tencent.com/product/ses) | 腾讯云邮件发送服务 |
-| [SendGrid](https://sendgrid.com/) | 全球邮件发送 API 平台 |
-| [Mailgun](https://www.mailgun.com/) | 开发者友好的邮件 API |
-| [Amazon SES](https://aws.amazon.com/ses/) | AWS 邮件发送服务 |
+| 名称                                                        | 简介                       |
+| ----------------------------------------------------------- | -------------------------- |
+| [Mailcow](https://mailcow.email/)                           | 开源一体化邮件服务器套件   |
+| [Mailu](https://mailu.io/)                                  | 轻量 Docker 部署邮件服务器 |
+| [iRedMail](https://www.iredmail.org/)                       | 老牌开源邮件服务器方案     |
+| [Poste.io](https://poste.io/)                               | 一条命令部署的邮件服务器   |
+| [Mail-in-a-Box](https://mailinabox.email/)                  | 一键自建邮件服务器         |
+| [Modoboa](https://modoboa.org/)                             | 开源邮件与域名管理平台     |
+| [Roundcube](https://roundcube.net/)                         | 老牌 Webmail 客户端        |
+| [Postfix](https://www.postfix.org/)                         | 最常用的开源 MTA           |
+| [Dovecot](https://www.dovecot.org/)                         | 开源 IMAP / POP3 服务      |
+| [Exim](https://www.exim.org/)                               | 老牌开源 MTA，Debian 默认  |
+| [阿里云邮件推送](https://www.aliyun.com/product/directmail) | 阿里云事务 / 营销邮件服务  |
+| [腾讯云邮件推送](https://cloud.tencent.com/product/ses)     | 腾讯云邮件发送服务         |
+| [SendGrid](https://sendgrid.com/)                           | 全球邮件发送 API 平台      |
+| [Mailgun](https://www.mailgun.com/)                         | 开发者友好的邮件 API       |
+| [Amazon SES](https://aws.amazon.com/ses/)                   | AWS 邮件发送服务           |
 
 ## :repeat: 备份 & 同步
 
-| 名称 | 简介 |
-| --- | --- |
-| [Restic](https://restic.net/) | 加密去重备份工具，支持 S3 / MinIO |
-| [BorgBackup](https://borgbackup.readthedocs.io/) | 去重压缩备份，Linux 常用 |
-| [Kopia](https://kopia.io/) | 跨平台加密增量备份 |
-| [Duplicati](https://www.duplicati.com/) | 图形化增量备份，支持多种云存储 |
-| [Duplicity](http://duplicity.nongnu.org/) | 命令行加密增量备份 |
-| [rsnapshot](https://rsnapshot.org/) | 基于 rsync 的快照备份 |
-| [Bacula](https://www.bacula.org/) | 企业级开源备份系统 |
-| [Bareos](https://www.bareos.com/) | Bacula 衍生开源备份平台 |
-| [UrBackup](https://www.urbackup.org/) | 客户端 / 服务器备份方案 |
-| [Veeam Community Edition](https://www.veeam.com/) | 企业级备份免费版 |
-| [Syncthing](https://syncthing.net/) | 开源点对点文件同步，无需中心服务器 |
-| [rclone](https://rclone.org/) | 云存储同步 / 挂载瑞士军刀，支持几十种后端 |
-| [rsync](https://rsync.samba.org/) | 经典增量文件同步工具 |
-| [FreeFileSync](https://freefilesync.org/) | 图形化文件夹对比与同步 |
-| [Resilio Sync](https://www.resilio.com/) | 基于 P2P 的文件同步（付费） |
-| [微力同步](https://www.verysync.com/) | 国产 P2P 文件同步工具 |
+| 名称                                              | 简介                                      |
+| ------------------------------------------------- | ----------------------------------------- |
+| [Restic](https://restic.net/)                     | 加密去重备份工具，支持 S3 / MinIO         |
+| [BorgBackup](https://borgbackup.readthedocs.io/)  | 去重压缩备份，Linux 常用                  |
+| [Kopia](https://kopia.io/)                        | 跨平台加密增量备份                        |
+| [Duplicati](https://www.duplicati.com/)           | 图形化增量备份，支持多种云存储            |
+| [Duplicity](http://duplicity.nongnu.org/)         | 命令行加密增量备份                        |
+| [rsnapshot](https://rsnapshot.org/)               | 基于 rsync 的快照备份                     |
+| [Bacula](https://www.bacula.org/)                 | 企业级开源备份系统                        |
+| [Bareos](https://www.bareos.com/)                 | Bacula 衍生开源备份平台                   |
+| [UrBackup](https://www.urbackup.org/)             | 客户端 / 服务器备份方案                   |
+| [Veeam Community Edition](https://www.veeam.com/) | 企业级备份免费版                          |
+| [Syncthing](https://syncthing.net/)               | 开源点对点文件同步，无需中心服务器        |
+| [rclone](https://rclone.org/)                     | 云存储同步 / 挂载瑞士军刀，支持几十种后端 |
+| [rsync](https://rsync.samba.org/)                 | 经典增量文件同步工具                      |
+| [FreeFileSync](https://freefilesync.org/)         | 图形化文件夹对比与同步                    |
+| [Resilio Sync](https://www.resilio.com/)          | 基于 P2P 的文件同步（付费）               |
+| [微力同步](https://www.verysync.com/)             | 国产 P2P 文件同步工具                     |
 
 ## :shield: 堡垒机 & 身份认证
 
@@ -539,41 +539,41 @@
 
 ## :no_entry_sign: 安全防护
 
-| 名称 | 简介 |
-| --- | --- |
-| [Wazuh](https://wazuh.com/) | 开源主机入侵检测与安全监控平台 |
-| [OSSEC](https://www.ossec.net/) | 老牌开源 HIDS |
-| [Suricata](https://suricata.io/) | 高性能网络入侵检测 / 防御 |
-| [Snort](https://www.snort.org/) | 老牌开源 IDS / IPS |
-| [Zeek](https://zeek.org/) | 网络安全监控与流量分析 |
-| [fail2ban](https://github.com/fail2ban/fail2ban) | 防暴力破解，自动封禁异常 IP |
-| [CrowdSec](https://www.crowdsec.net/) | 众包式入侵防御与 IP 封禁 |
-| [ClamAV](https://www.clamav.net/) | 开源杀毒引擎，邮件与文件扫描 |
-| [OpenVAS](https://www.openvas.org/) | 开源漏洞扫描器 |
-| [Nmap](https://nmap.org/) | 网络探测与端口扫描神器 |
-| [Lynis](https://cisofy.com/lynis/) | Linux 主机安全审计工具 |
-| [AIDE](https://aide.github.io/) | 文件完整性检查 |
-| [Trivy](https://trivy.dev/) | 容器镜像与依赖漏洞扫描 |
-| [SonarQube](https://www.sonarsource.com/products/sonarqube/) | 代码质量与安全扫描平台 |
-| [OWASP ZAP](https://www.zaproxy.org/) | Web 应用安全测试代理 |
+| 名称                                                         | 简介                           |
+| ------------------------------------------------------------ | ------------------------------ |
+| [Wazuh](https://wazuh.com/)                                  | 开源主机入侵检测与安全监控平台 |
+| [OSSEC](https://www.ossec.net/)                              | 老牌开源 HIDS                  |
+| [Suricata](https://suricata.io/)                             | 高性能网络入侵检测 / 防御      |
+| [Snort](https://www.snort.org/)                              | 老牌开源 IDS / IPS             |
+| [Zeek](https://zeek.org/)                                    | 网络安全监控与流量分析         |
+| [fail2ban](https://github.com/fail2ban/fail2ban)             | 防暴力破解，自动封禁异常 IP    |
+| [CrowdSec](https://www.crowdsec.net/)                        | 众包式入侵防御与 IP 封禁       |
+| [ClamAV](https://www.clamav.net/)                            | 开源杀毒引擎，邮件与文件扫描   |
+| [OpenVAS](https://www.openvas.org/)                          | 开源漏洞扫描器                 |
+| [Nmap](https://nmap.org/)                                    | 网络探测与端口扫描神器         |
+| [Lynis](https://cisofy.com/lynis/)                           | Linux 主机安全审计工具         |
+| [AIDE](https://aide.github.io/)                              | 文件完整性检查                 |
+| [Trivy](https://trivy.dev/)                                  | 容器镜像与依赖漏洞扫描         |
+| [SonarQube](https://www.sonarsource.com/products/sonarqube/) | 代码质量与安全扫描平台         |
+| [OWASP ZAP](https://www.zaproxy.org/)                        | Web 应用安全测试代理           |
 
 ## :hammer_and_wrench: 自动化运维 & IaC
 
-| 名称 | 简介 |
-| --- | --- |
-| [Ansible](https://www.ansible.com/) | 无 Agent 自动化配置管理，运维标配 |
-| [AWX](https://github.com/ansible/awx) | Ansible 官方 Web 管理平台 |
-| [Semaphore](https://semaphoreui.com/) | 轻量 Ansible Web UI |
-| [SaltStack](https://saltproject.io/) | 大规模自动化配置管理 |
-| [Puppet](https://www.puppet.com/) | 老牌配置管理工具 |
-| [Chef](https://www.chef.io/) | 基础设施即代码配置管理 |
-| [Terraform](https://developer.hashicorp.com/terraform) | 多云基础设施编排标准 |
-| [OpenTofu](https://opentofu.org/) | Terraform 开源分支 |
-| [Pulumi](https://www.pulumi.com/) | 用编程语言编写 IaC |
-| [Vagrant](https://www.vagrantup.com/) | 本地开发环境虚拟机管理 |
-| [Packer](https://developer.hashicorp.com/packer) | 镜像构建工具 |
-| [cloud-init](https://cloud-init.io/) | 云主机初始化配置标准 |
-| [StackStorm](https://stackstorm.com/) | 事件驱动自动化平台 |
+| 名称                                                   | 简介                              |
+| ------------------------------------------------------ | --------------------------------- |
+| [Ansible](https://www.ansible.com/)                    | 无 Agent 自动化配置管理，运维标配 |
+| [AWX](https://github.com/ansible/awx)                  | Ansible 官方 Web 管理平台         |
+| [Semaphore](https://semaphoreui.com/)                  | 轻量 Ansible Web UI               |
+| [SaltStack](https://saltproject.io/)                   | 大规模自动化配置管理              |
+| [Puppet](https://www.puppet.com/)                      | 老牌配置管理工具                  |
+| [Chef](https://www.chef.io/)                           | 基础设施即代码配置管理            |
+| [Terraform](https://developer.hashicorp.com/terraform) | 多云基础设施编排标准              |
+| [OpenTofu](https://opentofu.org/)                      | Terraform 开源分支                |
+| [Pulumi](https://www.pulumi.com/)                      | 用编程语言编写 IaC                |
+| [Vagrant](https://www.vagrantup.com/)                  | 本地开发环境虚拟机管理            |
+| [Packer](https://developer.hashicorp.com/packer)       | 镜像构建工具                      |
+| [cloud-init](https://cloud-init.io/)                   | 云主机初始化配置标准              |
+| [StackStorm](https://stackstorm.com/)                  | 事件驱动自动化平台                |
 
 ## :zap: 大数据 & 数据集成
 
@@ -622,53 +622,53 @@
 
 ## :tv: 远程桌面
 
-| 名称 | 简介 |
-| --- | --- |
-| [RustDesk](https://rustdesk.com/) | 开源免费远程桌面，可自建中继服务器 |
-| [ToDesk](https://www.todesk.com/) | 国产流畅远程控制，个人免费 |
-| [向日葵](https://sunlogin.oray.com/) | 老牌国产远程控制，全平台覆盖 |
-| [TeamViewer](https://www.teamviewer.com/) | 全球知名远程桌面（商用收费） |
-| [AnyDesk](https://anydesk.com/) | 轻量流畅的远程桌面工具 |
-| [Parsec](https://parsec.app/) | 低延迟远程桌面，游戏 / 设计场景常用 |
-| [Sunshine](https://github.com/LizardByte/Sunshine/) | 开源游戏串流服务端 |
-| [Moonlight](https://moonlight-stream.org/) | NVIDIA GameStream 兼容串流客户端 |
-| [NoMachine](https://www.nomachine.com/) | 高性能远程桌面，跨平台 |
-| [TigerVNC](https://tigervnc.org/) | 开源 VNC 服务端 / 客户端 |
-| [TightVNC](https://www.tightvnc.com/) | 轻量 VNC 工具 |
-| [RealVNC](https://www.realvnc.com/) | 老牌 VNC 商业方案 |
-| [XRDP](https://www.xrdp.org/) | Linux 上实现 RDP 协议 |
-| [Chrome Remote Desktop](https://remotedesktop.google.com/) | 谷歌浏览器远程桌面 |
-| [网易UU远程](https://uuyc.163.com/) | 网易出品远程控制，游戏低延迟 |
+| 名称                                                       | 简介                                |
+| ---------------------------------------------------------- | ----------------------------------- |
+| [RustDesk](https://rustdesk.com/)                          | 开源免费远程桌面，可自建中继服务器  |
+| [ToDesk](https://www.todesk.com/)                          | 国产流畅远程控制，个人免费          |
+| [向日葵](https://sunlogin.oray.com/)                       | 老牌国产远程控制，全平台覆盖        |
+| [TeamViewer](https://www.teamviewer.com/)                  | 全球知名远程桌面（商用收费）        |
+| [AnyDesk](https://anydesk.com/)                            | 轻量流畅的远程桌面工具              |
+| [Parsec](https://parsec.app/)                              | 低延迟远程桌面，游戏 / 设计场景常用 |
+| [Sunshine](https://github.com/LizardByte/Sunshine/)        | 开源游戏串流服务端                  |
+| [Moonlight](https://moonlight-stream.org/)                 | NVIDIA GameStream 兼容串流客户端    |
+| [NoMachine](https://www.nomachine.com/)                    | 高性能远程桌面，跨平台              |
+| [TigerVNC](https://tigervnc.org/)                          | 开源 VNC 服务端 / 客户端            |
+| [TightVNC](https://www.tightvnc.com/)                      | 轻量 VNC 工具                       |
+| [RealVNC](https://www.realvnc.com/)                        | 老牌 VNC 商业方案                   |
+| [XRDP](https://www.xrdp.org/)                              | Linux 上实现 RDP 协议               |
+| [Chrome Remote Desktop](https://remotedesktop.google.com/) | 谷歌浏览器远程桌面                  |
+| [网易UU远程](https://uuyc.163.com/)                        | 网易出品远程控制，游戏低延迟        |
 
 ## :earth_asia: 云服务商
 
-| 名称 | 简介 |
-| --- | --- |
-| [阿里云](https://www.aliyun.com/) | 国内市场份额第一的云厂商 |
-| [腾讯云](https://cloud.tencent.com/) | 国内主流云厂商，轻量服务器口碑好 |
-| [华为云](https://www.huaweicloud.com/) | 华为云，政企与信创场景多 |
-| [百度智能云](https://cloud.baidu.com/) | 百度云，AI 能力突出 |
-| [火山引擎](https://www.volcengine.com/) | 字节跳动云服务 |
-| [天翼云](https://www.ctyun.cn/) | 中国电信云服务 |
-| [移动云](https://ecloud.10086.cn/) | 中国移动云服务 |
-| [联通云](https://cloud.wo.cn/) | 中国联通云服务 |
-| [京东云](https://www.jdcloud.com/) | 京东云服务 |
-| [UCloud](https://www.ucloud.cn/) | 中立公有云厂商 |
-| [青云](https://www.qingcloud.com/) | 企业级云与超融合 |
-| [金山云](https://www.ksyun.com/) | 金山云服务 |
-| [AWS](https://aws.amazon.com/) | 全球云服务龙头 |
-| [Microsoft Azure](https://azure.microsoft.com/) | 微软公有云 |
-| [Google Cloud](https://cloud.google.com/) | 谷歌云平台 |
-| [Oracle Cloud](https://www.oracle.com/cloud/) | Oracle 云，永久免费额度较多 |
-| [IBM Cloud](https://www.ibm.com/cloud) | IBM 企业云 |
-| [DigitalOcean](https://www.digitalocean.com/) | 开发者友好云主机 |
-| [Vultr](https://www.vultr.com/) | 按小时计费，全球节点多 |
-| [Linode (Akamai)](https://www.linode.com/) | 老牌海外 VPS |
-| [Hetzner](https://www.hetzner.com/) | 欧洲高性价比云主机 |
-| [OVHcloud](https://www.ovhcloud.com/) | 欧洲老牌云与独立服务器 |
-| [Contabo](https://contabo.com/) | 大内存低价 VPS |
-| [RackNerd](https://www.racknerd.com/) | 低价年付 VPS |
-| [搬瓦工](https://bandwagonhost.com/) | 老牌 CN2 线路 VPS |
+| 名称                                            | 简介                             |
+| ----------------------------------------------- | -------------------------------- |
+| [阿里云](https://www.aliyun.com/)               | 国内市场份额第一的云厂商         |
+| [腾讯云](https://cloud.tencent.com/)            | 国内主流云厂商，轻量服务器口碑好 |
+| [华为云](https://www.huaweicloud.com/)          | 华为云，政企与信创场景多         |
+| [百度智能云](https://cloud.baidu.com/)          | 百度云，AI 能力突出              |
+| [火山引擎](https://www.volcengine.com/)         | 字节跳动云服务                   |
+| [天翼云](https://www.ctyun.cn/)                 | 中国电信云服务                   |
+| [移动云](https://ecloud.10086.cn/)              | 中国移动云服务                   |
+| [联通云](https://cloud.wo.cn/)                  | 中国联通云服务                   |
+| [京东云](https://www.jdcloud.com/)              | 京东云服务                       |
+| [UCloud](https://www.ucloud.cn/)                | 中立公有云厂商                   |
+| [青云](https://www.qingcloud.com/)              | 企业级云与超融合                 |
+| [金山云](https://www.ksyun.com/)                | 金山云服务                       |
+| [AWS](https://aws.amazon.com/)                  | 全球云服务龙头                   |
+| [Microsoft Azure](https://azure.microsoft.com/) | 微软公有云                       |
+| [Google Cloud](https://cloud.google.com/)       | 谷歌云平台                       |
+| [Oracle Cloud](https://www.oracle.com/cloud/)   | Oracle 云，永久免费额度较多      |
+| [IBM Cloud](https://www.ibm.com/cloud)          | IBM 企业云                       |
+| [DigitalOcean](https://www.digitalocean.com/)   | 开发者友好云主机                 |
+| [Vultr](https://www.vultr.com/)                 | 按小时计费，全球节点多           |
+| [Linode (Akamai)](https://www.linode.com/)      | 老牌海外 VPS                     |
+| [Hetzner](https://www.hetzner.com/)             | 欧洲高性价比云主机               |
+| [OVHcloud](https://www.ovhcloud.com/)           | 欧洲老牌云与独立服务器           |
+| [Contabo](https://contabo.com/)                 | 大内存低价 VPS                   |
+| [RackNerd](https://www.racknerd.com/)           | 低价年付 VPS                     |
+| [搬瓦工](https://bandwagonhost.com/)            | 老牌 CN2 线路 VPS                |
 
 ## :triangular_flag_on_post: 域名注册 & 备案
 
@@ -695,23 +695,23 @@
 
 ## :rocket: CDN & 加速
 
-| 名称 | 简介 |
-| --- | --- |
-| [Cloudflare](https://www.cloudflare.com/) | 全球免费 CDN + WAF + DNS |
-| [阿里云 CDN](https://www.aliyun.com/product/cdn) | 阿里云内容分发网络 |
-| [腾讯云 CDN](https://cloud.tencent.com/product/cdn) | 腾讯云内容分发网络 |
-| [华为云 CDN](https://www.huaweicloud.com/product/cdn.html) | 华为云内容分发网络 |
-| [百度智能云 CDN](https://cloud.baidu.com/product/cdn.html) | 百度云 CDN |
-| [又拍云](https://www.upyun.com/) | 云存储 + CDN 一体化 |
-| [七牛云](https://www.qiniu.com/) | 多媒体云服务与 CDN |
-| [白山云](https://www.baishan.com/) | 边缘云与 CDN 服务 |
-| [网宿](https://www.wangsu.com/) | 老牌 CDN 服务商 |
-| [Fastly](https://www.fastly.com/) | 海外高性能边缘云 |
-| [Akamai](https://www.akamai.com/) | 全球 CDN 鼻祖 |
-| [Bunny CDN](https://bunny.net/) | 高性价比海外 CDN |
-| [KeyCDN](https://www.keycdn.com/) | 按量计费的海外 CDN |
-| [jsDelivr](https://www.jsdelivr.com/) | 开源项目免费 CDN |
-| [UNPKG](https://unpkg.com/) | npm 包 CDN 直链 |
+| 名称                                                       | 简介                     |
+| ---------------------------------------------------------- | ------------------------ |
+| [Cloudflare](https://www.cloudflare.com/)                  | 全球免费 CDN + WAF + DNS |
+| [阿里云 CDN](https://www.aliyun.com/product/cdn)           | 阿里云内容分发网络       |
+| [腾讯云 CDN](https://cloud.tencent.com/product/cdn)        | 腾讯云内容分发网络       |
+| [华为云 CDN](https://www.huaweicloud.com/product/cdn.html) | 华为云内容分发网络       |
+| [百度智能云 CDN](https://cloud.baidu.com/product/cdn.html) | 百度云 CDN               |
+| [又拍云](https://www.upyun.com/)                           | 云存储 + CDN 一体化      |
+| [七牛云](https://www.qiniu.com/)                           | 多媒体云服务与 CDN       |
+| [白山云](https://www.baishan.com/)                         | 边缘云与 CDN 服务        |
+| [网宿](https://www.wangsu.com/)                            | 老牌 CDN 服务商          |
+| [Fastly](https://www.fastly.com/)                          | 海外高性能边缘云         |
+| [Akamai](https://www.akamai.com/)                          | 全球 CDN 鼻祖            |
+| [Bunny CDN](https://bunny.net/)                            | 高性价比海外 CDN         |
+| [KeyCDN](https://www.keycdn.com/)                          | 按量计费的海外 CDN       |
+| [jsDelivr](https://www.jsdelivr.com/)                      | 开源项目免费 CDN         |
+| [UNPKG](https://unpkg.com/)                                | npm 包 CDN 直链          |
 
 ## :wrench: 在线工具
 

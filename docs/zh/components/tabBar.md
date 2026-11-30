@@ -163,9 +163,12 @@ const list = [
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
 | icon | 图标 | `string` | - |
+| iconPrefix | 图标扩展前缀，方便用户扩展自己的图标库 | `string` | - |
 | title | 标题 | `string` | - |
 | name | 唯一标识 | `string`\|`number` | - |
 | value | 徽标显示值，当为徽标为点时候，必须要value设置true或者有值 | `string`\|`number`\|`boolean` | - |
+| customStyle | 定义需要用到的外部样式 | `CSSProperties` | - |
+| customClass | 自定义外部类名 | `string` | - |
 
 ## Events
 

@@ -15,6 +15,17 @@
 <hy-divider text="分割"></hy-divider>
 ```
 
+### 加载更多
+
+```html
+<!-- 加载更多 -->
+<hy-divider text="loadMore"></hy-divider>
+<!-- 加载中 -->
+<hy-divider text="loading"></hy-divider>
+<!-- 没有更多 -->
+<hy-divider text="noMore"></hy-divider>
+```
+
 ### 设置虚线
 
 - 通过设置`dashed`指定虚线

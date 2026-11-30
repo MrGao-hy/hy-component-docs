@@ -40,42 +40,42 @@
 
 ## :rocket: 跨端框架
 
-| 名称 | 简介 |
-| --- | --- |
-| [Electron](https://www.electronjs.org/) | 桌面跨端老牌方案，VS Code / 飞书同款 |
-| [Tauri](https://tauri.app/) | Rust 内核桌面应用，体积小、内存低 |
-| [NW.js](https://nwjs.io/) | 老牌 Node + Web 桌面方案 |
-| [React Native](https://reactnative.dev/) | Meta 出品，用 React 写原生 App |
-| [Flutter](https://flutter.dev/) | Google 出品，Dart 跨端 UI 框架 |
-| [uni-app](https://uniapp.dcloud.net.cn/) | DCloud 出品，一套代码编译多端 |
-| [Taro](https://taro.jd.com/) | 京东开源，用 React / Vue 写小程序 |
-| [Capacitor](https://capacitorjs.com/) | Ionic 团队出品，Web 应用打包原生 |
-| [Ionic](https://ionicframework.com/) | 老牌混合 App 框架 |
-| [Apache Cordova](https://cordova.apache.org/) | 经典混合 App 方案 |
-| [NativeScript](https://nativescript.org/) | 原生能力直连的跨端框架 |
-| [Hippy](https://github.com/Tencent/Hippy) | 腾讯开源跨端框架 |
-| [Kuikly](https://github.com/Tencent-TDS/KuiklyUI) | 腾讯开源 Kotlin 跨端框架 |
-| [Lynx](https://lynxjs.org/) | 字节开源跨端框架 |
-| [Remax](https://remaxjs.org/) | 阿里开源小程序框架 |
-| [Chameleon](https://github.com/didi/chameleon) | 滴滴开源跨端框架 |
+| 名称                                              | 简介                                 |
+| ------------------------------------------------- | ------------------------------------ |
+| [Electron](https://www.electronjs.org/)           | 桌面跨端老牌方案，VS Code / 飞书同款 |
+| [Tauri](https://tauri.app/)                       | Rust 内核桌面应用，体积小、内存低    |
+| [NW.js](https://nwjs.io/)                         | 老牌 Node + Web 桌面方案             |
+| [React Native](https://reactnative.dev/)          | Meta 出品，用 React 写原生 App       |
+| [Flutter](https://flutter.dev/)                   | Google 出品，Dart 跨端 UI 框架       |
+| [uni-app](https://uniapp.dcloud.net.cn/)          | DCloud 出品，一套代码编译多端        |
+| [Taro](https://taro.jd.com/)                      | 京东开源，用 React / Vue 写小程序    |
+| [Capacitor](https://capacitorjs.com/)             | Ionic 团队出品，Web 应用打包原生     |
+| [Ionic](https://ionicframework.com/)              | 老牌混合 App 框架                    |
+| [Apache Cordova](https://cordova.apache.org/)     | 经典混合 App 方案                    |
+| [NativeScript](https://nativescript.org/)         | 原生能力直连的跨端框架               |
+| [Hippy](https://github.com/Tencent/Hippy)         | 腾讯开源跨端框架                     |
+| [Kuikly](https://github.com/Tencent-TDS/KuiklyUI) | 腾讯开源 Kotlin 跨端框架             |
+| [Lynx](https://lynxjs.org/)                       | 字节开源跨端框架                     |
+| [Remax](https://remaxjs.org/)                     | 阿里开源小程序框架                   |
+| [Chameleon](https://github.com/didi/chameleon)    | 滴滴开源跨端框架                     |
 
 ## :package: 运行时 & 包管理
 
-| 名称 | 简介 |
-| --- | --- |
-| [Node.js](https://nodejs.org/zh-cn) | 最主流的 JavaScript 运行时 |
-| [Deno](https://deno.com/) | 默认安全、原生 TS 的运行时 |
-| [Bun](https://bun.sh/) | 高性能一体化 JS 工具链 |
-| [npm](https://www.npmjs.com/) | Node 官方包管理器 |
-| [pnpm](https://pnpm.io/) | 硬链接节省磁盘，Monorepo 友好 |
-| [yarn](https://yarnpkg.com/) | Facebook 出品包管理器 |
-| [cnpm](https://npmmirror.com/) | 国内 npm 镜像客户端 |
-| [Corepack](https://nodejs.org/api/corepack.html) | Node 官方包管理器版本管理 |
-| [nvm](https://github.com/nvm-sh/nvm) | 最常用的 Node 版本管理器 |
-| [n](https://github.com/tj/n) | 轻量 Node 版本切换 |
-| [fnm](https://github.com/Schniz/fnm) | Rust 编写的快速版本管理器 |
-| [Volta](https://volta.sh/) | 项目级 Node 工具链锁定 |
-| [asdf](https://asdf-vm.com/) | 多语言运行时版本统一管理 |
+| 名称                                             | 简介                          |
+| ------------------------------------------------ | ----------------------------- |
+| [Node.js](https://nodejs.org/zh-cn)              | 最主流的 JavaScript 运行时    |
+| [Deno](https://deno.com/)                        | 默认安全、原生 TS 的运行时    |
+| [Bun](https://bun.sh/)                           | 高性能一体化 JS 工具链        |
+| [npm](https://www.npmjs.com/)                    | Node 官方包管理器             |
+| [pnpm](https://pnpm.io/)                         | 硬链接节省磁盘，Monorepo 友好 |
+| [yarn](https://yarnpkg.com/)                     | Facebook 出品包管理器         |
+| [cnpm](https://npmmirror.com/)                   | 国内 npm 镜像客户端           |
+| [Corepack](https://nodejs.org/api/corepack.html) | Node 官方包管理器版本管理     |
+| [nvm](https://github.com/nvm-sh/nvm)             | 最常用的 Node 版本管理器      |
+| [n](https://github.com/tj/n)                     | 轻量 Node 版本切换            |
+| [fnm](https://github.com/Schniz/fnm)             | Rust 编写的快速版本管理器     |
+| [Volta](https://volta.sh/)                       | 项目级 Node 工具链锁定        |
+| [asdf](https://asdf-vm.com/)                     | 多语言运行时版本统一管理      |
 
 ## :art: UI 组件库 & 后台模板
 
@@ -83,7 +83,7 @@
 | --- | --- |
 | [Element Plus](https://element-plus.org/zh-CN/) | Vue 3 桌面端组件库，国内使用最广 |
 | [Ant Design Vue](https://ant-design-vue.github.io/zh-cn/) | 蚂蚁企业级 Vue 组件库 |
-| [Naive UI](https://www.naiveui.com/zh-CN) |  TypeScript 友好的 Vue 3 组件库 |
+| [Naive UI](https://www.naiveui.com/zh-CN) | TypeScript 友好的 Vue 3 组件库 |
 | [Arco Design Vue](https://arco.design/vue) | 字节出品企业级 Vue 组件库 |
 | [TDesign](https://tdesign.tencent.com/) | 腾讯开源多端设计体系 |
 | [Vuetify](https://vuetifyjs.com/) | Material Design 风格 Vue 组件库 |
@@ -112,85 +112,85 @@
 
 ## :jigsaw: 状态管理 & 数据请求
 
-| 名称 | 简介 |
-| --- | --- |
-| [Pinia](https://pinia.vuejs.org/zh/) | Vue 3 官方状态管理库 |
-| [Vuex](https://vuex.vuejs.org/zh/) | Vue 2 官方状态管理 |
-| [Redux Toolkit](https://redux-toolkit.js.org/) | React 官方推荐状态管理 |
-| [Zustand](https://zustand-demo.pmnd.rs/) | 轻量 React 状态管理 |
-| [Jotai](https://jotai.org/) | 原子化 React 状态管理 |
-| [Recoil](https://recoiljs.org/) | Meta 出品 React 状态管理 |
-| [MobX](https://mobx.js.org/) | 响应式状态管理 |
-| [XState](https://stately.ai/docs/xstate) | 状态机驱动的状态管理 |
-| [TanStack Query](https://tanstack.com/query) | 服务端状态与请求缓存 |
-| [SWR](https://swr.vercel.app/zh-CN) | Vercel 出品数据请求库 |
-| [Apollo Client](https://www.apollographql.com/docs/react/) | GraphQL 客户端 |
-| [urql](https://nearform.com/open-source/urql/) | 轻量 GraphQL 客户端 |
-| [Axios](https://www.axios-http.cn/) | 最流行的 HTTP 请求库 |
-| [alova](https://alova.js.org/zh-CN) | 国产请求策略库，场景化封装 |
-| [ofetch](https://github.com/unjs/ofetch) | 现代化 fetch 封装 |
-| [ky](https://github.com/sindresorhus/ky) | 基于 fetch 的小巧请求库 |
+| 名称                                                       | 简介                       |
+| ---------------------------------------------------------- | -------------------------- |
+| [Pinia](https://pinia.vuejs.org/zh/)                       | Vue 3 官方状态管理库       |
+| [Vuex](https://vuex.vuejs.org/zh/)                         | Vue 2 官方状态管理         |
+| [Redux Toolkit](https://redux-toolkit.js.org/)             | React 官方推荐状态管理     |
+| [Zustand](https://zustand-demo.pmnd.rs/)                   | 轻量 React 状态管理        |
+| [Jotai](https://jotai.org/)                                | 原子化 React 状态管理      |
+| [Recoil](https://recoiljs.org/)                            | Meta 出品 React 状态管理   |
+| [MobX](https://mobx.js.org/)                               | 响应式状态管理             |
+| [XState](https://stately.ai/docs/xstate)                   | 状态机驱动的状态管理       |
+| [TanStack Query](https://tanstack.com/query)               | 服务端状态与请求缓存       |
+| [SWR](https://swr.vercel.app/zh-CN)                        | Vercel 出品数据请求库      |
+| [Apollo Client](https://www.apollographql.com/docs/react/) | GraphQL 客户端             |
+| [urql](https://nearform.com/open-source/urql/)             | 轻量 GraphQL 客户端        |
+| [Axios](https://www.axios-http.cn/)                        | 最流行的 HTTP 请求库       |
+| [alova](https://alova.js.org/zh-CN)                        | 国产请求策略库，场景化封装 |
+| [ofetch](https://github.com/unjs/ofetch)                   | 现代化 fetch 封装          |
+| [ky](https://github.com/sindresorhus/ky)                   | 基于 fetch 的小巧请求库    |
 
 ## :hammer: 构建 & 测试
 
-| 名称 | 简介 |
-| --- | --- |
-| [Vite](https://cn.vitejs.dev/) | 下一代前端构建工具 |
-| [Webpack](https://webpack.js.org/) | 老牌模块打包器 |
-| [Rollup](https://rollupjs.org/) | 库打包首选 |
-| [esbuild](https://esbuild.github.io/) | Go 编写的极速打包器 |
-| [Rspack](https://rspack.dev/zh/) | Rust 重写的 Webpack 兼容打包器 |
-| [Turbopack](https://turbo.build/pack) | Vercel 出品增量打包器 |
-| [Parcel](https://parceljs.org/) | 零配置打包工具 |
-| [SWC](https://swc.rs/) | Rust 编写的 TS / JS 编译器 |
-| [Babel](https://babeljs.io/) | JS 语法编译转换标准 |
-| [PostCSS](https://postcss.org/) | CSS 转换工具链 |
-| [Sass](https://sass-lang.com/) | 成熟 CSS 预处理器 |
-| [Less](https://lesscss.org/) | 老牌 CSS 预处理器 |
-| [Stylus](https://stylus-lang.com/) | 简洁 CSS 预处理器 |
-| [UnoCSS](https://unocss.dev/) | 即时原子化 CSS 引擎 |
-| [Tailwind CSS](https://tailwindcss.com/) | 原子化 CSS 框架 |
-| [Vitest](https://vitest.dev/) | Vite 生态单元测试框架 |
-| [Jest](https://jestjs.io/) | 老牌 JS 测试框架 |
-| [Cypress](https://www.cypress.io/) | E2E 测试利器，调试体验好 |
-| [Playwright](https://playwright.dev/) | 微软出品跨浏览器 E2E 测试 |
-| [Puppeteer](https://pptr.dev/) | Chrome 自动化控制 |
-| [Storybook](https://storybook.js.org/) | 组件开发与文档工作台 |
-| [Testing Library](https://testing-library.com/) | 面向用户行为的测试工具 |
-| [MSW](https://mswjs.io/) | 接口 Mock 与请求拦截 |
-| [ESLint](https://eslint.org/) | JS / TS 代码规范检查 |
-| [Prettier](https://prettier.io/) | 代码格式化工具 |
-| [Stylelint](https://stylelint.io/) | CSS 规范检查 |
-| [Husky](https://typicode.github.io/husky/) | Git Hooks 管理 |
-| [lint-staged](https://github.com/lint-staged/lint-staged) | 只检查暂存区文件 |
-| [Commitlint](https://commitlint.js.org/) | Git 提交信息规范校验 |
-| [Changesets](https://github.com/changesets/changesets) | Monorepo 版本与发布管理 |
-| [Semantic Release](https://semantic-release.gitbook.io/) | 自动化版本发布 |
+| 名称                                                      | 简介                           |
+| --------------------------------------------------------- | ------------------------------ |
+| [Vite](https://cn.vitejs.dev/)                            | 下一代前端构建工具             |
+| [Webpack](https://webpack.js.org/)                        | 老牌模块打包器                 |
+| [Rollup](https://rollupjs.org/)                           | 库打包首选                     |
+| [esbuild](https://esbuild.github.io/)                     | Go 编写的极速打包器            |
+| [Rspack](https://rspack.dev/zh/)                          | Rust 重写的 Webpack 兼容打包器 |
+| [Turbopack](https://turbo.build/pack)                     | Vercel 出品增量打包器          |
+| [Parcel](https://parceljs.org/)                           | 零配置打包工具                 |
+| [SWC](https://swc.rs/)                                    | Rust 编写的 TS / JS 编译器     |
+| [Babel](https://babeljs.io/)                              | JS 语法编译转换标准            |
+| [PostCSS](https://postcss.org/)                           | CSS 转换工具链                 |
+| [Sass](https://sass-lang.com/)                            | 成熟 CSS 预处理器              |
+| [Less](https://lesscss.org/)                              | 老牌 CSS 预处理器              |
+| [Stylus](https://stylus-lang.com/)                        | 简洁 CSS 预处理器              |
+| [UnoCSS](https://unocss.dev/)                             | 即时原子化 CSS 引擎            |
+| [Tailwind CSS](https://tailwindcss.com/)                  | 原子化 CSS 框架                |
+| [Vitest](https://vitest.dev/)                             | Vite 生态单元测试框架          |
+| [Jest](https://jestjs.io/)                                | 老牌 JS 测试框架               |
+| [Cypress](https://www.cypress.io/)                        | E2E 测试利器，调试体验好       |
+| [Playwright](https://playwright.dev/)                     | 微软出品跨浏览器 E2E 测试      |
+| [Puppeteer](https://pptr.dev/)                            | Chrome 自动化控制              |
+| [Storybook](https://storybook.js.org/)                    | 组件开发与文档工作台           |
+| [Testing Library](https://testing-library.com/)           | 面向用户行为的测试工具         |
+| [MSW](https://mswjs.io/)                                  | 接口 Mock 与请求拦截           |
+| [ESLint](https://eslint.org/)                             | JS / TS 代码规范检查           |
+| [Prettier](https://prettier.io/)                          | 代码格式化工具                 |
+| [Stylelint](https://stylelint.io/)                        | CSS 规范检查                   |
+| [Husky](https://typicode.github.io/husky/)                | Git Hooks 管理                 |
+| [lint-staged](https://github.com/lint-staged/lint-staged) | 只检查暂存区文件               |
+| [Commitlint](https://commitlint.js.org/)                  | Git 提交信息规范校验           |
+| [Changesets](https://github.com/changesets/changesets)    | Monorepo 版本与发布管理        |
+| [Semantic Release](https://semantic-release.gitbook.io/)  | 自动化版本发布                 |
 
 ## :art: 设计 & 协作
 
-| 名称 | 简介 |
-| --- | --- |
-| [Figma](https://www.figma.com/) | 主流在线 UI 设计与团队协作工具 |
-| [Sketch](https://www.sketch.com/) | macOS 老牌 UI 设计工具 |
-| [Adobe XD](https://helpx.adobe.com/xd/get-started.html) | Adobe 出品 UI / 原型设计 |
-| [Penpot](https://penpot.app/) | 开源在线设计协作平台 |
-| [MasterGo](https://mastergo.com/) | 国产在线设计协作工具 |
-| [Pixso](https://pixso.cn/) | 国产一体化设计协作平台 |
-| [蓝湖](https://lanhuapp.com/) | 设计稿标注 / 切图 / 协作 |
-| [即时设计](https://js.design/) | 国产在线设计工具 |
-| [Canva](https://www.canva.cn/) | 在线平面设计平台 |
-| [稿定设计](https://www.gaoding.com/) | 在线抠图 / 海报设计 |
-| [创客贴](https://www.chuangkit.com/) | 在线模板设计 |
-| [iconfont](https://www.iconfont.cn/) | 阿里巴巴矢量图标库 |
-| [Iconify](https://iconify.design/) | 全网图标聚合搜索 |
-| [IconPark](https://iconpark.oceanengine.com/) | 字节开源图标库 |
-| [unDraw](https://undraw.co/) | 免费可商用插画库 |
-| [Freepik](https://www.freepik.com/) | 素材与矢量图资源库 |
-| [Unsplash](https://unsplash.com/) | 高质量免费图片 |
-| [Pexels](https://www.pexels.com/zh-cn/) | 免费图片与视频素材 |
-| [Lottiefiles](https://lottiefiles.com/) | Lottie 动画资源库 |
-| [remove.bg](https://www.remove.bg/zh) | AI 一键抠图 |
+| 名称                                                    | 简介                           |
+| ------------------------------------------------------- | ------------------------------ |
+| [Figma](https://www.figma.com/)                         | 主流在线 UI 设计与团队协作工具 |
+| [Sketch](https://www.sketch.com/)                       | macOS 老牌 UI 设计工具         |
+| [Adobe XD](https://helpx.adobe.com/xd/get-started.html) | Adobe 出品 UI / 原型设计       |
+| [Penpot](https://penpot.app/)                           | 开源在线设计协作平台           |
+| [MasterGo](https://mastergo.com/)                       | 国产在线设计协作工具           |
+| [Pixso](https://pixso.cn/)                              | 国产一体化设计协作平台         |
+| [蓝湖](https://lanhuapp.com/)                           | 设计稿标注 / 切图 / 协作       |
+| [即时设计](https://js.design/)                          | 国产在线设计工具               |
+| [Canva](https://www.canva.cn/)                          | 在线平面设计平台               |
+| [稿定设计](https://www.gaoding.com/)                    | 在线抠图 / 海报设计            |
+| [创客贴](https://www.chuangkit.com/)                    | 在线模板设计                   |
+| [iconfont](https://www.iconfont.cn/)                    | 阿里巴巴矢量图标库             |
+| [Iconify](https://iconify.design/)                      | 全网图标聚合搜索               |
+| [IconPark](https://iconpark.oceanengine.com/)           | 字节开源图标库                 |
+| [unDraw](https://undraw.co/)                            | 免费可商用插画库               |
+| [Freepik](https://www.freepik.com/)                     | 素材与矢量图资源库             |
+| [Unsplash](https://unsplash.com/)                       | 高质量免费图片                 |
+| [Pexels](https://www.pexels.com/zh-cn/)                 | 免费图片与视频素材             |
+| [Lottiefiles](https://lottiefiles.com/)                 | Lottie 动画资源库              |
+| [remove.bg](https://www.remove.bg/zh)                   | AI 一键抠图                    |
 
 ## :hammer_and_wrench: 常用在线工具
 

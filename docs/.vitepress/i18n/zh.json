@@ -272,13 +272,8 @@
         ]
     },
     "search": {
-        "provider": "algolia",
         "options": {
-            "appId": "V9DGA3FXG2",
-            "apiKey": "ed4fa620b5ad0f03c1b4b5cc4070db81",
-            "indexName": "hy-design-uni",
             "askAi": {
-                "assistantId": "Y7gDNX5nDOtI",
                 "sidePanel": {
                     "button": {
                         "translations": {

@@ -51,40 +51,40 @@
 
 ## :building_construction: 框架 & 中间件
 
-| 名称 | 简介 |
-| --- | --- |
-| [Spring Boot](https://spring.io/projects/spring-boot) | Java 企业级开发事实标准 |
-| [Spring Cloud](https://spring.io/projects/spring-cloud) | 微服务开发全家桶 |
-| [Spring Cloud Alibaba](https://sca.aliyun.com/) | 阿里系微服务组件集合 |
-| [Quarkus](https://quarkus.io/) | 云原生 Java 框架，启动快、内存低 |
-| [Micronaut](https://micronaut.io/) | 面向微服务的现代 JVM 框架 |
-| [Vert.x](https://vertx.io/) | JVM 上的响应式应用工具包 |
-| [Helidon](https://helidon.io/) | Oracle 开源轻量微服务框架 |
-| [Solon](https://solon.noear.org/) | 国产轻量高性能 Java 框架 |
-| [JFinal](https://jfinal.com/) | 国产极简快速开发框架 |
-| [Dropwizard](https://www.dropwizard.io/) | 轻量 RESTful 微服务框架 |
-| [Apache Dubbo](https://cn.dubbo.apache.org/) | 高性能 RPC 与服务治理框架 |
-| [gRPC](https://grpc.io/) | Google 高性能 RPC 框架 |
-| [Apache Thrift](https://thrift.apache.org/) | 跨语言 RPC 框架 |
-| [Netty](https://netty.io/) | 高性能异步网络通信框架 |
-| [MyBatis](https://mybatis.org/mybatis-3/zh_CN/) | 半自动化 ORM 框架 |
-| [MyBatis-Plus](https://baomidou.com/) | MyBatis 增强，简化 CRUD |
-| [Hibernate](https://hibernate.org/) | 老牌全自动 ORM 框架 |
-| [Spring Data JPA](https://spring.io/projects/spring-data-jpa) | Spring 生态 JPA 封装 |
-| [ShardingSphere](https://shardingsphere.apache.org/) | 分库分表与读写分离中间件 |
-| [Seata](https://seata.apache.org/) | 分布式事务解决方案 |
-| [Sentinel](https://sentinelguard.io/zh-cn/) | 阿里流量控制与熔断降级 |
-| [Nacos](https://nacos.io/) | 注册中心 + 配置中心 |
-| [Apollo](https://www.apolloconfig.com/) | 携程开源配置中心 |
-| [XXL-JOB](https://www.xuxueli.com/xxl-job/) | 分布式任务调度平台 |
-| [PowerJob](https://www.powerjob.tech/) | 分布式任务调度与计算框架 |
-| [RabbitMQ](https://www.rabbitmq.com/) | 轻量可靠消息队列 |
-| [Apache Kafka](https://kafka.apache.org/) | 高吞吐分布式消息流平台 |
-| [RocketMQ](https://rocketmq.apache.org/) | 阿里开源高可靠消息队列 |
-| [Apache Pulsar](https://pulsar.apache.org/) | 云原生消息与流处理平台 |
-| [Elasticsearch](https://www.elastic.co/elasticsearch) | 分布式搜索与分析引擎 |
-| [Canal](https://github.com/alibaba/canal) | 阿里 MySQL 增量订阅与同步 |
-| [Resilience4j](https://resilience4j.readme.io/) | 轻量熔断限流容错库 |
+| 名称                                                          | 简介                             |
+| ------------------------------------------------------------- | -------------------------------- |
+| [Spring Boot](https://spring.io/projects/spring-boot)         | Java 企业级开发事实标准          |
+| [Spring Cloud](https://spring.io/projects/spring-cloud)       | 微服务开发全家桶                 |
+| [Spring Cloud Alibaba](https://sca.aliyun.com/)               | 阿里系微服务组件集合             |
+| [Quarkus](https://quarkus.io/)                                | 云原生 Java 框架，启动快、内存低 |
+| [Micronaut](https://micronaut.io/)                            | 面向微服务的现代 JVM 框架        |
+| [Vert.x](https://vertx.io/)                                   | JVM 上的响应式应用工具包         |
+| [Helidon](https://helidon.io/)                                | Oracle 开源轻量微服务框架        |
+| [Solon](https://solon.noear.org/)                             | 国产轻量高性能 Java 框架         |
+| [JFinal](https://jfinal.com/)                                 | 国产极简快速开发框架             |
+| [Dropwizard](https://www.dropwizard.io/)                      | 轻量 RESTful 微服务框架          |
+| [Apache Dubbo](https://cn.dubbo.apache.org/)                  | 高性能 RPC 与服务治理框架        |
+| [gRPC](https://grpc.io/)                                      | Google 高性能 RPC 框架           |
+| [Apache Thrift](https://thrift.apache.org/)                   | 跨语言 RPC 框架                  |
+| [Netty](https://netty.io/)                                    | 高性能异步网络通信框架           |
+| [MyBatis](https://mybatis.org/mybatis-3/zh_CN/)               | 半自动化 ORM 框架                |
+| [MyBatis-Plus](https://baomidou.com/)                         | MyBatis 增强，简化 CRUD          |
+| [Hibernate](https://hibernate.org/)                           | 老牌全自动 ORM 框架              |
+| [Spring Data JPA](https://spring.io/projects/spring-data-jpa) | Spring 生态 JPA 封装             |
+| [ShardingSphere](https://shardingsphere.apache.org/)          | 分库分表与读写分离中间件         |
+| [Seata](https://seata.apache.org/)                            | 分布式事务解决方案               |
+| [Sentinel](https://sentinelguard.io/zh-cn/)                   | 阿里流量控制与熔断降级           |
+| [Nacos](https://nacos.io/)                                    | 注册中心 + 配置中心              |
+| [Apollo](https://www.apolloconfig.com/)                       | 携程开源配置中心                 |
+| [XXL-JOB](https://www.xuxueli.com/xxl-job/)                   | 分布式任务调度平台               |
+| [PowerJob](https://www.powerjob.tech/)                        | 分布式任务调度与计算框架         |
+| [RabbitMQ](https://www.rabbitmq.com/)                         | 轻量可靠消息队列                 |
+| [Apache Kafka](https://kafka.apache.org/)                     | 高吞吐分布式消息流平台           |
+| [RocketMQ](https://rocketmq.apache.org/)                      | 阿里开源高可靠消息队列           |
+| [Apache Pulsar](https://pulsar.apache.org/)                   | 云原生消息与流处理平台           |
+| [Elasticsearch](https://www.elastic.co/elasticsearch)         | 分布式搜索与分析引擎             |
+| [Canal](https://github.com/alibaba/canal)                     | 阿里 MySQL 增量订阅与同步        |
+| [Resilience4j](https://resilience4j.readme.io/)               | 轻量熔断限流容错库               |
 
 ## :test_tube: 测试 & 诊断
 
@@ -109,37 +109,37 @@
 
 ## :toolbox: 常用类库
 
-| 名称 | 简介 |
-| --- | --- |
-| [Lombok](https://projectlombok.org/) | 注解消除样板代码 |
-| [MapStruct](https://mapstruct.org/) | 编译期 Bean 映射 |
-| [Hutool](https://hutool.cn/) | 国产全能 Java 工具库 |
-| [Guava](https://github.com/google/guava) | Google 核心 Java 工具库 |
-| [Apache Commons](https://commons.apache.org/) | Apache 通用工具组件集合 |
-| [Fastjson2](https://github.com/alibaba/fastjson2) | 阿里高性能 JSON 库 |
-| [Jackson](https://github.com/FasterXML/jackson) | Spring 默认 JSON 序列化 |
-| [Gson](https://github.com/google/gson) | Google 轻量 JSON 库 |
-| [Caffeine](https://github.com/ben-manes/caffeine) | 高性能本地缓存 |
-| [Disruptor](https://lmax-exchange.github.io/disruptor/) | 高性能无锁并发队列 |
-| [OkHttp](https://square.github.io/okhttp/) | 高效 HTTP 客户端 |
-| [Retrofit](https://square.github.io/retrofit/) | 类型安全 HTTP 客户端 |
-| [OpenFeign](https://spring.io/projects/spring-cloud-openfeign) | 声明式 HTTP 调用 |
-| [SLF4J](https://www.slf4j.org/) | Java 日志门面标准 |
-| [Logback](https://logback.qos.ch/) | SLF4J 原生实现 |
-| [Log4j2](https://logging.apache.org/log4j/2.x/) | 高性能日志框架 |
+| 名称                                                           | 简介                    |
+| -------------------------------------------------------------- | ----------------------- |
+| [Lombok](https://projectlombok.org/)                           | 注解消除样板代码        |
+| [MapStruct](https://mapstruct.org/)                            | 编译期 Bean 映射        |
+| [Hutool](https://hutool.cn/)                                   | 国产全能 Java 工具库    |
+| [Guava](https://github.com/google/guava)                       | Google 核心 Java 工具库 |
+| [Apache Commons](https://commons.apache.org/)                  | Apache 通用工具组件集合 |
+| [Fastjson2](https://github.com/alibaba/fastjson2)              | 阿里高性能 JSON 库      |
+| [Jackson](https://github.com/FasterXML/jackson)                | Spring 默认 JSON 序列化 |
+| [Gson](https://github.com/google/gson)                         | Google 轻量 JSON 库     |
+| [Caffeine](https://github.com/ben-manes/caffeine)              | 高性能本地缓存          |
+| [Disruptor](https://lmax-exchange.github.io/disruptor/)        | 高性能无锁并发队列      |
+| [OkHttp](https://square.github.io/okhttp/)                     | 高效 HTTP 客户端        |
+| [Retrofit](https://square.github.io/retrofit/)                 | 类型安全 HTTP 客户端    |
+| [OpenFeign](https://spring.io/projects/spring-cloud-openfeign) | 声明式 HTTP 调用        |
+| [SLF4J](https://www.slf4j.org/)                                | Java 日志门面标准       |
+| [Logback](https://logback.qos.ch/)                             | SLF4J 原生实现          |
+| [Log4j2](https://logging.apache.org/log4j/2.x/)                | 高性能日志框架          |
 
 ## :globe_with_meridians: 接口调试 & 文档
 
-| 名称 | 简介 |
-| --- | --- |
-| [Postman](https://www.postman.com/downloads/) | 接口调试、Mock、自动化测试 |
-| [Apifox](https://apifox.com/) | API 文档 / 调试 / Mock 一体化 |
-| [Insomnia](https://insomnia.rest/) | 开源接口调试客户端 |
-| [Bruno](https://www.usebruno.com/) | 离线优先的开源 API 客户端 |
-| [Hoppscotch](https://hoppscotch.io/) | 开源在线接口调试 |
-| [Swagger UI](https://swagger.io/tools/swagger-ui/) | OpenAPI 文档可视化 |
-| [Knife4j](https://doc.xiaominfo.com/) | 国产 Swagger 增强文档 |
-| [YApi](https://yapi.pro/) | 开源接口管理平台 |
+| 名称                                               | 简介                          |
+| -------------------------------------------------- | ----------------------------- |
+| [Postman](https://www.postman.com/downloads/)      | 接口调试、Mock、自动化测试    |
+| [Apifox](https://apifox.com/)                      | API 文档 / 调试 / Mock 一体化 |
+| [Insomnia](https://insomnia.rest/)                 | 开源接口调试客户端            |
+| [Bruno](https://www.usebruno.com/)                 | 离线优先的开源 API 客户端     |
+| [Hoppscotch](https://hoppscotch.io/)               | 开源在线接口调试              |
+| [Swagger UI](https://swagger.io/tools/swagger-ui/) | OpenAPI 文档可视化            |
+| [Knife4j](https://doc.xiaominfo.com/)              | 国产 Swagger 增强文档         |
+| [YApi](https://yapi.pro/)                          | 开源接口管理平台              |
 
 ## :hammer_and_wrench: 常用在线工具
 

@@ -290,7 +290,7 @@ const indexList = computed(() =>
 | 变量名                          | 说明                 | 默认值                                 |
 | ------------------------------- | -------------------- | -------------------------------------- |
 | `--hy-index-anchor-text-color`  | 索引标题文字颜色     | 跟随 `--hy-text-color`                 |
-| `--hy-index-anchor-background`  | 索引标题背景色       | 跟随 `--hy-background--container`      |
+| `--hy-index-anchor-background`  | 索引标题背景色       | `transparent`      |
 | `--hy-index-anchor-primary`     | 激活索引标题文字颜色 | 跟随 `--hy-primary`                    |
 | `--hy-index-anchor-font-size`   | 索引标题字号         | 跟随 `--hy-font-size-sm`               |
 | `--hy-index-anchor-font-weight` | 索引标题字重         | 跟随 `--hy-font-weight-medium`         |

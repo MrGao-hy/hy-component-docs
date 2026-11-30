@@ -18,12 +18,9 @@
 ```html
 <!-- 全局使用 -->
 <hy-swiper :list="list"></hy-swiper>
-<!-- 单个组件引入 -->
-<HySwiper :list="list"></HySwiper>
 ```
 
 ```ts
-import { HySwiper } from '@hy-app/ui';
 import { ref } from 'vue';
 
 const list = ref([
