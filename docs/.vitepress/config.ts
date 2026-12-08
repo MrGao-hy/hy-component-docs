@@ -50,9 +50,9 @@ export default defineConfig({
         search: {
             provider: 'algolia',
             options: {
-                appId: 'V9DGA3FXG2',
-                apiKey: 'ed4fa620b5ad0f03c1b4b5cc4070db81',
-                indexName: 'hy-design-uni',
+                appId: 'HSRGU8NRB9',
+                apiKey: '5460a3fb3ab447078d16a602e9871d25',
+                indexName: 'hy-app-ui-docs',
                 askAi: {
                     assistantId: 'Y7gDNX5nDOtI',
                     sidePanel: {
@@ -90,8 +90,6 @@ export default defineConfig({
     head: [
         ['link', { rel: 'icon', href: '/images/hy_logo_light.png' }],
         ['meta', { name: 'algolia-site-verification', content: '111E9669FBAE56F8' }],
-        // 首屏语言检测脚本（渲染前执行，避免语言闪烁）
-        // langRedirectHead,
     ],
     markdown: {
         lineNumbers: true,
