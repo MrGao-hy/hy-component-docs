@@ -55,6 +55,7 @@ export default defineConfig({
                 indexName: 'hy-app-ui-docs',
                 askAi: {
                     assistantId: 'e6447cd5-07bc-4ffd-985c-2793701a8385',
+                    agentStudio: true,
                     sidePanel: {
                         panel: {
                             suggestedQuestions: true,
