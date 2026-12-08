@@ -10,6 +10,7 @@
 | [VS Code](https://code.visualstudio.com/Download) | 轻量级跨平台编辑器 |
 | [WebStorm](https://www.jetbrains.com/webstorm/) | JetBrains 全家桶之专业前端 IDE（付费） |
 | [HBuilderX](https://www.dcloud.io/hbuilderx.html) | uni-app 官方推荐 IDE |
+| [HBuilderV](https://www.dcloud.io/hbuilderv.html) | 一个 IDE，什么都能开发 |
 | [Snipaste](https://zh.snipaste.com/) | 轻量截图 + 贴图 |
 | [Postman](https://www.postman.com/downloads/) | 接口调试、Mock、自动化测试 |
 | [git](https://git-scm.com/) | 分布式版本控制 |
