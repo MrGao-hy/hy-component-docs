@@ -54,7 +54,7 @@ export default defineConfig({
                 apiKey: '5460a3fb3ab447078d16a602e9871d25',
                 indexName: 'hy-app-ui-docs',
                 askAi: {
-                    assistantId: 'Y7gDNX5nDOtI',
+                    assistantId: 'e6447cd5-07bc-4ffd-985c-2793701a8385',
                     sidePanel: {
                         panel: {
                             suggestedQuestions: true,
