@@ -221,8 +221,8 @@ const list = ref([
 | `--hy-swiper-title-bg`             | 标题背景色         | `rgba(0, 0, 0, 0.3)`                   |
 | `--hy-swiper-indicator-height`     | 指示条高度         | `4px`                                  |
 | `--hy-swiper-indicator-bar-width`  | 指示条滑块宽度     | `22px`                                 |
-| `--hy-swiper-dot-size`             | 圆点尺寸           | `5px`                                  |
-| `--hy-swiper-dot-active-width`     | 激活圆点宽度       | `12px`                                 |
+| `--hy-swiper-dot-size`             | 圆点尺寸           | `6px`                                  |
+| `--hy-swiper-dot-active-width`     | 激活圆点宽度       | `20px`                                 |
 | `--hy-swiper-title-color`          | 标题颜色           | `#ffffff`                              |
 | `--hy-swiper-indicator-bar-radius` | 线型指示器滑块圆角 | 跟随 `--hy-radius-semicircle`（100px） |
 | `--hy-swiper-indicator-bar-bg`     | 线型指示器滑块背景 | `#ffffff`                              |
