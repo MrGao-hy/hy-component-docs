@@ -1,4 +1,4 @@
-# Empty 内容为空组件
+# Empty 空状态组件
 
 > 该组件用于需要加载内容，但是加载的第一页数据就为空，提示一个"没有内容"的场景， 我们精心挑选了十几个场景的图标，方便您使用。
 
@@ -67,7 +67,7 @@
 | 参数 | 说明 | 类型 | 默认值 |
 | --- | --- | --- | --- |
 | show | 是否显示组件 | `boolean` | true |
-| mode | 缺省页内容 | `string` | content |
+| mode | 缺省页内容[^1] | `EmptyModeType` | content |
 | imageUrl | 空状态icon图片 | `string` | - |
 | zIndex | 组件层级 | `number` | 889 |
 | width | 图片宽度，数值默认单位px | `string`\|`number` | 240px |
@@ -103,10 +103,6 @@
 | `--hy-empty-description-color`      | 描述文字颜色     | 跟随 `--hy-text-color--grey`           |
 | `--hy-empty-description-margin-top` | 描述文字上外边距 | 跟随 `--hy-border-margin-padding-base` |
 
-[^1]: `normal`：默认尺寸；`large`：大尺寸； `small`：小尺寸；`mini`：迷你尺寸
-
-[^2]: `error`：#fa3534；`warning`：#ff9900；`success`：#19be6b；`primary`：#2979ff； `info`：#909399；
-
-[^3]: `circle`：两边为半圆；`square`：方形带圆角
+[^1]: `card`：暂无银行卡；`content`：页面暂无数据；`search`：搜索无结果；`address`：暂无地址；`network`：网络异常；`order`：暂无订单；`coupon`：暂无优惠券；`history`：暂无历史记录；`message`：暂无消息；`comment`：暂无评论；`integral`：暂无积分；`notification`：暂无通知；`shop`：暂无购物车；`activity`：暂无活动；`loading`：加载中
 
 <demo-model url="pages-design/empty/empty"></demo-model>
