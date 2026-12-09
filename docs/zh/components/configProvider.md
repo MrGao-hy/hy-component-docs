@@ -6,7 +6,26 @@
 | -------- | --- | ---------- | ------------ |
 | ✔        | ✔   | ✔          | ✔            |
 
-## 深色模式
+## :japanese_castle:基本使用示例
+
+华玥组件通过丰富的 CSS 变量来组织样式，通过覆盖这些 CSS 变量，可以实现定制主题、动态切换主题等效果。
+
+::: tip 温馨提示
+
+`hy-config-provider` 最佳方法是放置在根目录下。可以下载模板参考[模板使用示例](/guide/start.html#脚手架快速搭建)
+
+:::
+
+```html
+<template>
+    <hy-config-provider>
+        <!-- 页面内容 -->
+        <view class="home-page"></view>
+    </hy-config-provider>
+</template>
+```
+
+### 深色模式
 
 将 `ConfigProvider` 组件的 `theme` 属性设置为 `dark`，即可开启深色模式。深色模式会全局生效，使页面上的所有华玥组件变为深色风格。
 
@@ -20,9 +39,7 @@
 
 :::
 
-### 开启深色模式
-
-```vue
+```html
 <template>
     <hy-config-provider theme="dark">
         <!-- 应用内容 -->
@@ -32,7 +49,7 @@
 
 ### 动态切换主题
 
-```vue
+```html
 <template>
     <hy-config-provider :theme="currentTheme">
         <hy-button @click="toggleTheme">
@@ -54,23 +71,13 @@
 
 ---
 
-## 定制主题
-
-华玥组件通过丰富的 CSS 变量来组织样式，通过覆盖这些 CSS 变量，可以实现定制主题、动态切换主题等效果。
-
-::: tip 温馨提示
-
-`hy-config-provider` 必须放置在根目录下，然后每个页面导入。
-
-:::
-
 ### 配置主题色
 
-通过 `themeColor` 和 `themeLightColor` 属性快速配置主题色：
+通过 `themeColor` 属性配置主题色。组件会自动生成两个 CSS 变量：主色调 `--hy-theme-color`，以及浅色变体 `--hy-theme--light`（浅色模式下为主题色与白色按 80% 比例混合，深色模式下为主题色与黑色混合），按钮、标签等组件的浅色背景会自动适配，无需手动配置浅色值：
 
-```vue
+```html
 <template>
-    <hy-config-provider themeColor="#2979ff" themeLightColor="#ecf5ff">
+    <hy-config-provider themeColor="#2979ff">
         <!-- 应用内容 -->
     </hy-config-provider>
 </template>
@@ -80,7 +87,7 @@
 
 通过 `customStyle` 属性传入自定义的 CSS 变量，实现更灵活的主题定制：
 
-```vue
+```html
 <template>
     <hy-config-provider :custom-style="customStyle">
         <!-- 应用内容 -->
@@ -100,19 +107,19 @@
             case 'jindong':
                 customStyle.value = {
                     '--hy-text-color': '#000000',
-                    '--hy-primary-color': '#e53935',
+                    '--hy-theme-color': '#e53935',
                 };
                 break;
             case 'ali':
                 customStyle.value = {
                     '--hy-text-color': '#ff4400',
-                    '--hy-primary-color': '#ff4400',
+                    '--hy-theme-color': '#ff4400',
                 };
                 break;
             default:
                 customStyle.value = {
                     '--hy-text-color': '#1890ff',
-                    '--hy-primary-color': '#1890ff',
+                    '--hy-theme-color': '#1890ff',
                 };
         }
     });
@@ -121,22 +128,16 @@
 
 ### 通过 CSS 覆盖变量
 
-这些变量的默认值定义在 `page` 节点上（H5 环境定义在 `:root` 节点上），可以直接通过 CSS 进行覆盖：
+设置 `theme` 属性后，组件根节点会挂上 `hy-theme--light` 或 `hy-theme--dark` 类名，主题变量的默认值就定义在这两个类上（完整变量清单见组件库 `libs/css/_vars.scss`）。覆盖时请使用相同或更高优先级的选择器，例如：
 
 ```scss
-/* 默认主题（未配置 theme） */
-page {
-    --hy-text-color: #000000;
-    --hy-background: #f8f8f8;
-}
-
-/* 亮色主题 */
+/* 亮色主题变量覆盖 */
 page .hy-theme--light {
     --hy-text-color: #000000;
     --hy-background: #f8f8f8;
 }
 
-/* 暗色主题 */
+/* 暗色主题变量覆盖 */
 page .hy-theme--dark {
     --hy-text-color: #ffffff;
     --hy-background: #1b1b1f;
@@ -145,34 +146,15 @@ page .hy-theme--dark {
 
 ---
 
-## 高度配置
-
-`hy-config-provider` 组件默认会设置固定高度，以适配不同设备的安全区域。但该设置可能导致页面滚动事件 `onPageScroll` 无法触发。
-
-### 默认高度计算
-
-组件内置的高度计算逻辑会自动适配顶部状态栏和底部安全区域：
-
-```scss
-.hy-config-provider {
-    /* 基础高度：视口高度 - 顶部状态栏高度 */
-    height: calc(100vh - var(--window-top));
-    /* 兼容 iOS 旧版本安全区域（constant 已逐步废弃） */
-    height: calc(100vh - var(--window-top) - constant(safe-area-inset-bottom));
-    /* 兼容 iOS 新版本安全区域 */
-    height: calc(100vh - var(--window-top) - env(safe-area-inset-bottom));
-}
-```
-
 ## API
 
-| 参数        | 说明                     | 类型               | 默认值 |
-| ----------- | ------------------------ | ------------------ | ------ |
-| theme       | 主题色，暗色或者默认白色 | `dark`\|`light`    | -      |
-| themeColor  | 主题颜色                 | `string`           | -      |
-| padding     | 内边距，数值默认单位px   | `string`\|`number` | -      |
-| customStyle | 自定义需要用到的外部样式 | `CSSProperties`    | -      |
-| customClass | 自定义外部类名           | `string`           | -      |
+| 参数        | 说明                     | 类型                                 | 默认值   |
+| ----------- | ------------------------ | ------------------------------------ | -------- |
+| theme       | 主题色，暗色或者默认白色 | `'dark'` \| `'light'`                | ''       |
+| themeColor  | 主题颜色                 | `string`                             | #3c9cff  |
+| padding     | 内边距，单位px           | `string` \| `number`                 | -        |
+| customClass | 定义需要用到的主题类名   | `string`                             | -        |
+| customStyle | 定义需要用到的外部样式   | `CSSProperties` \| `CSSProperties[]` | -        |
 
 ### ConfigProvider Slots
 
