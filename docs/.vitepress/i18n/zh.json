@@ -285,13 +285,13 @@
                         "suggestedQuestions": true,
                         "translations": {
                             "header": {
-                                "title": "询问 AI",
+                                "title": "询问 小E",
                                 "conversationHistoryTitle": "我的对话历史",
                                 "newConversationText": "开始新的对话",
                                 "viewConversationHistoryText": "对话历史"
                             },
                             "promptForm": {
-                                "promptPlaceholderText": "提问",
+                                "promptPlaceholderText": "快来找小E问问吧",
                                 "promptAnsweringText": "正在回答...",
                                 "promptAskAnotherQuestionText": "再问一个问题",
                                 "promptDisclaimerText": "回答由 AI 生成，可能会出错。",
@@ -315,8 +315,8 @@
                                 "errorTitleText": "聊天错误"
                             },
                             "newConversationScreen": {
-                                "titleText": "我今天能帮你什么？",
-                                "introductionText": "我会搜索你的文档，快速帮你找到设置指南、功能细节和故障排除提示。"
+                                "titleText": "主人，华玥小E前来报到",
+                                "introductionText": "小E会检索 @hy-app/ui 文档，帮您查找组件用法、API参数，提供可直接复制的示例代码，搞定多端兼容和各类组件问题哒~"
                             },
                             "logo": {
                                 "poweredByText": "由algolia提供支持"
@@ -362,21 +362,7 @@
                         "reportMissingResultsLinkText": "点击反馈"
                     },
                     "resultsScreen": {
-                        "askAiPlaceholder": "没有找到？试试问问玥玥AI小助手："
-                    },
-                    "askAiScreen": {
-                        "disclaimerText": "答案由 AI 生成，可能不准确，请自行验证。",
-                        "relatedSourcesText": "相关来源",
-                        "thinkingText": "思考中...",
-                        "copyButtonText": "复制",
-                        "copyButtonCopiedText": "已复制！",
-                        "copyButtonTitle": "复制",
-                        "likeButtonTitle": "赞",
-                        "dislikeButtonTitle": "踩",
-                        "thanksForFeedbackText": "感谢你的反馈！",
-                        "preToolCallText": "搜索中...",
-                        "duringToolCallText": "搜索 ",
-                        "afterToolCallText": "已搜索"
+                        "askAiPlaceholder": "没有找到？试试问问华玥小U您的AI小助手："
                     },
                     "footer": {
                         "selectText": "选择",

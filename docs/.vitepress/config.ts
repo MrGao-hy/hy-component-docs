@@ -8,6 +8,12 @@ import zhLocale from './i18n/zh.json';
 // 根据浏览器语言自动切换文档语言（脚本逻辑见 lang-redirect.ts）
 import { langRedirectHead } from './lang-redirect';
 
+const starterPrompts = [
+    'What are your best-selling headphones?',
+    'Help me find a gift under $50',
+    'Compare espresso machines',
+];
+
 export default defineConfig({
     lang: 'zh-CN',
     title: '组件库',
@@ -55,7 +61,7 @@ export default defineConfig({
                 indexName: 'hy-app-ui-docs',
                 askAi: {
                     assistantId: 'e6447cd5-07bc-4ffd-985c-2793701a8385',
-                    agentStudio: true,
+                    suggestedQuestions: true, // 直接放到这里！
                     sidePanel: {
                         panel: {
                             suggestedQuestions: true,
